@@ -1,0 +1,44 @@
+[
+  {
+    "name": "MicroStrategy Incorporated",
+    "ticker": "MSTR",
+    "holdings_btc": 158000,
+    "market_cap_usd": 6500000000,
+    "source_link": "https://www.microstrategy.com/"
+  },
+  {
+    "name": "Tesla, Inc.",
+    "ticker": "TSLA",
+    "holdings_btc": 10000,
+    "market_cap_usd": 800000000000,
+    "source_link": "https://www.tesla.com/"
+  },
+  {
+    "name": "Marathon Digital Holdings",
+    "ticker": "MARA",
+    "holdings_btc": 35000,
+    "market_cap_usd": 1200000000,
+    "source_link": "https://www.marathondh.com/"
+  },
+  {
+    "name": "Galaxy Digital Holdings",
+    "ticker": "GLXY",
+    "holdings_btc": 17000,
+    "market_cap_usd": 2000000000,
+    "source_link": "https://www.galaxydigital.io/"
+  },
+  {
+    "name": "Coinbase Global",
+    "ticker": "COIN",
+    "holdings_btc": 8000,
+    "market_cap_usd": 40000000000,
+    "source_link": "https://www.coinbase.com/"
+  },
+  {
+    "name": "Example Small Holder",
+    "ticker": "EX",
+    "holdings_btc": 500,
+    "market_cap_usd": null,
+    "source_link": ""
+  }
+]
